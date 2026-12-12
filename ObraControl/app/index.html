@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ObraControl</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>ObraControl</h1>
+    <p>Presupuestos · Cantidades · APUs · AIU</p>
+  </div>
+  <button id="resetBtn" class="danger">Restablecer ejemplo</button>
+</header>
+<main>
+<section class="card">
+  <h2>Proyecto</h2>
+  <div class="grid">
+    <label>Nombre<input id="projectName" placeholder="Ej. Vivienda Robledo"></label>
+    <label>Cliente<input id="client" placeholder="Cliente"></label>
+    <label>Moneda<select id="currency"><option value="COP">COP</option><option value="USD">USD</option></select></label>
+  </div>
+</section>
+
+<section class="card">
+  <div class="section-title"><h2>Actividades del presupuesto</h2><button id="addActivity">+ Actividad</button></div>
+  <div class="table-wrap">
+  <table><thead><tr><th>Código</th><th>Descripción</th><th>Unidad</th><th>Cantidad</th><th>PU</th><th>Total</th><th></th></tr></thead>
+  <tbody id="activities"></tbody></table>
+  </div>
+</section>
+
+<section class="card">
+  <div class="section-title"><h2>APU de actividad seleccionada</h2><span id="selectedLabel">Selecciona una actividad</span></div>
+  <div id="apuPanel" class="empty">Selecciona una actividad para editar su APU.</div>
+</section>
+
+<section class="card">
+  <h2>AIU</h2>
+  <div class="grid small">
+    <label>Administración %<input id="adm" type="number" step="0.01"></label>
+    <label>Imprevistos %<input id="imp" type="number" step="0.01"></label>
+    <label>Utilidad %<input id="uti" type="number" step="0.01"></label>
+  </div>
+</section>
+
+<section class="card summary">
+  <h2>Resumen</h2>
+  <div id="summary"></div>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

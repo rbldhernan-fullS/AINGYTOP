@@ -1,0 +1,7 @@
+tipo;nombre;unidad;precio_cop
+Material;Cemento;bolsa;38000
+Material;Arena;m3;90000
+Material;Grava;m3;110000
+Mano de obra;Oficial;hora;18000
+Mano de obra;Ayudante;hora;12000
+Equipo;Mezcladora;hora;25000
